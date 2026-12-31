@@ -7,4 +7,6 @@
 - [Промпт аудита ответа LLM на галлюцинации](factcheck_audit_prompt.md)
 - [Эталонный Chain-of-Thought ответ (Data Science)](cot_reference_example.md)
 - [Модель угроз для малого бизнеса: с чего начать защиту данных](infosec-threat-model-article.md)
+- [Тренды кофейного меню 2027: что добавить в чашку](coffee-trends-article.md)
+- [Уход за кожей подростка: простая рутина без лишних средств](skincare-teen-routine-article.md) · [English version](skincare-teen-routine-article-en.md)
 - Код: [`rag_pipeline.py`](rag_pipeline.py), [`ab_test.py`](ab_test.py)
