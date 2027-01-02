@@ -10,4 +10,5 @@
 - [Тренды кофейного меню 2027: что добавить в чашку](coffee-trends-article.md)
 - [Уход за кожей подростка: простая рутина без лишних средств](skincare-teen-routine-article.md) · [English version](skincare-teen-routine-article-en.md)
 - [How Small Teams Can Use AI for Content Without Losing Quality](ai-content-workflow-article.md)
+- Демо: [`csv_cleanup_demo.mjs`](csv_cleanup_demo.mjs) — очистка и проверка CSV-списка заказов (Node.js, без зависимостей), пример данных: [orders.csv](orders.csv)
 - Код: [`rag_pipeline.py`](rag_pipeline.py), [`ab_test.py`](ab_test.py)
